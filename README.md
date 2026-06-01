@@ -7,6 +7,8 @@ It is for files you already trust but macOS refuses to open with messages like
 "Apple could not verify this file is free of malware." Welcomer does not scan
 for malware, bypass system security settings, or disable Gatekeeper.
 
+Korean documentation: [README.ko.md](README.ko.md)
+
 ## Features
 
 - Drag and drop files or folders for review.
@@ -53,7 +55,3 @@ should be Developer ID signed, hardened-runtime enabled, and notarized.
 3. Review the file list, origin, and quarantine status.
 4. Select only the items you want to change.
 5. Press **Remove quarantine**.
-
-## Korean
-
-한국어 README는 [README.ko.md](README.ko.md)를 참고하세요.
