@@ -43,7 +43,7 @@ struct LanguagePickerView: View {
     var body: some View {
         Picker(state.copy.languagePickerLabel, selection: $state.language) {
             ForEach(AppLanguage.allCases) { language in
-                Text(language.displayName).tag(language)
+                Text(language.displayName(in: state.language)).tag(language)
             }
         }
         .pickerStyle(.segmented)

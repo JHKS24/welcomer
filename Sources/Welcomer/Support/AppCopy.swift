@@ -10,14 +10,16 @@ enum AppLanguage: String, CaseIterable, Identifiable {
 
     var id: String { rawValue }
 
-    var displayName: String {
+    func displayName(in interfaceLanguage: AppLanguage) -> String {
+        let isKoreanInterface = interfaceLanguage.resolved == .korean
+
         switch self {
         case .system:
-            "System"
+            return isKoreanInterface ? "시스템" : "System"
         case .english:
-            "English"
+            return isKoreanInterface ? "영어" : "English"
         case .korean:
-            "한국어"
+            return "한국어"
         }
     }
 
